@@ -110,6 +110,7 @@ DEFAULT_DOCS = [
     "framework/qramm-overview.md",
     "framework/scoring-methodology.md",
     "implementation/getting-started.md",
+    "implementation/t2d-checklist.md",
     "templates/asset-inventory-template.md",
     "templates/evidence-collection-template.md",
     "templates/executive-report-template.md",

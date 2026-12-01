@@ -85,6 +85,7 @@ The toolkit maps QRAMM to eight frameworks and standards: NIST PQC, NIST CSF, CM
 - [Maturity levels](framework/maturity-levels.md) and [scoring methodology](framework/scoring-methodology.md)
 - [Toolkit overview](toolkit/toolkit-overview.md) and [toolkit screenshots](docs/toolkit-visuals.md)
 - [Getting started guide](implementation/getting-started.md)
+- [The T2D checklist](implementation/t2d-checklist.md): a first Time to Distrust drill on one page, to copy into your own runbooks
 - [Templates](templates/)
 
 ## Contributing
